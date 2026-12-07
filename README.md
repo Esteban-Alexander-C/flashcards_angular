@@ -7,10 +7,10 @@ A component-based flashcard web application built with **Angular** and **Bootstr
 ## Features (Planned & Implemented)
 
 - [x] Project setup with Angular and Bootstrap
-- [ ] Predefined deck of programming flashcards (question & answer)
-- [ ] Single-card view with flip toggle to reveal the answer
-- [ ] Dynamic progress bar and card counter
-- [ ] Simple navigation (Previous / Next) with boundary controls
+- [x] Predefined deck of programming flashcards (question & answer)
+- [x] Single-card view with flip toggle to reveal the answer
+- [x] Dynamic progress bar and card counter
+- [x] Simple navigation (Previous / Next) with boundary controls
 - [ ] Form to create custom flashcards *(Planned)*
 
 ## Tech Stack
