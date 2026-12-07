@@ -20,16 +20,17 @@ A component-based flashcard web application built with **Angular** and **Bootstr
 
 ## Local Setup
 
-1.Clone the repository and enter the project folder:
+1.  Clone the repository and enter the project folder:
    ```bash
    git clone https://github.com/Esteban-Alexander-C/flashcards_angular.git
    cd flashcards_angular
-2.Install dependencies
+   
+2.  Install dependencies
 
     npm install
 
-3.Run the development server
+3.  Run the development server
     
     ng serve
 
-4.Open http://localhost:4200/ in your browser
+4.  Open http://localhost:4200/ in your browser
