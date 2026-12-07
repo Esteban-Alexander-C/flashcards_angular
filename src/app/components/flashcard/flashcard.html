@@ -1,0 +1,28 @@
+@if (card) {
+    <div class ="card shadow-sm text-center p-4 my-3"
+    style="min-height: 240px; cursor: pointer;"
+    (click)="toggleFlip()">
+
+    <div class="card-body d-flex flex-column justify-content-bertween">
+        <!--Superior tag for the category-->
+        <div>
+            <span class="badge bg-primary">{{ card.category }}</span>
+        </div>
+
+        <!--Center of the card: Answer or question-->
+        <div>
+            @if (!isFlipped){
+                <h4 class="card-title">{{ card.question }}</h4>
+            } @else {
+                <p class="card-text fs-5 text-success fw-semibold">{{ card.answer }}</p>
+            }
+        </div>
+
+        <!--The last part of the card: Indication for the user-->
+        <small class="text-muted">
+            {{ isFlipped ? 'Click here to see the question' : 'Click here to reveal the answer'}}
+        </small>
+    </div>
+
+    </div>
+}

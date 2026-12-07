@@ -25,10 +25,11 @@ A component-based flashcard web application built with **Angular** and **Bootstr
    git clone https://github.com/Esteban-Alexander-C/flashcards_angular.git
 2.Install dependencies
 
-npm install
+    ```bash
+    npm install
 
 3.Run the development server
-
-ng serve
+    ```bash
+    ng serve
 
 4.Open http://localhost:4200/ in your browser

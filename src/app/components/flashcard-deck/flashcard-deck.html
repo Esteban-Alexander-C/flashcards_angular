@@ -1,0 +1,37 @@
+<div class="container mt-5" style="max-width: 650px;">
+  <h2 class="text-center mb-4">Developer Flashcards</h2>
+
+  <div class="d-flex justify-content-between mb-1">
+    <span class="fw-semibold">Progress</span>
+    <span class="text-muted">Card {{ currentIndex + 1 }} of {{ cards.length }} ({{ progressPercentage }}%)</span>
+  </div>
+
+  <div class="progress mb-4" style="height: 12px;">
+    <div 
+      class="progress-bar bg-success" 
+      role="progressbar" 
+      [style.width.%]="progressPercentage"
+      [attr.aria-valuenow]="progressPercentage" 
+      aria-valuemin="0" 
+      aria-valuemax="100">
+    </div>
+  </div>
+
+  <app-flashcard [card]="currentCard"></app-flashcard>
+
+  <div class="d-flex justify-content-between mt-4">
+    <button 
+      class="btn btn-outline-secondary px-4" 
+      (click)="previousCard()" 
+      [disabled]="currentIndex === 0">
+      &larr; Previous
+    </button>
+
+    <button 
+      class="btn btn-primary px-4" 
+      (click)="nextCard()" 
+      [disabled]="currentIndex === cards.length - 1">
+      Next &rarr;
+    </button>
+  </div>
+</div>
